@@ -13,6 +13,7 @@
     }
   ],
   "require": {
-    "tedivm/jshrink": "^1.8"
+    "tedivm/jshrink": "^1.8",
+    "aws/aws-sdk-php": "^3.366"
   }
 }
